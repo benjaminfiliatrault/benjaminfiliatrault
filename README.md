@@ -1,7 +1,5 @@
 # Benjamin Filiatrault
 
-[![My GitHub stats](https://github-readme-stats.vercel.app/api?username=benjaminfiliatrault)](https://github.com/anuraghazra/github-readme-stats)
-
 ## Introduction
 
 Welcome to my GitHub profile! I'm Benjamin Filiatrault, a passionate Software Engineer with a strong background in backend development and extensive experience in working with cloud infrastructure. I'm driven by a desire to leverage technology to create innovative solutions and make a positive impact on the world. Here, you'll find a collection of my projects, and explorations in the field of software engineering.
